@@ -1,0 +1,1 @@
+![](file:///C:/Users/maxga/Downloads/Diagrama%20de%20clases%20Monster%20TECG%20-%20UML%20class%20diagram.png)
