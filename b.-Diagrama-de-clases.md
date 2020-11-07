@@ -1,1 +1,1 @@
-![Diagrama de Clases](https://github.com/Datos-1-TEC/Proyecto-MonsterTECG/blob/master/src/Diagrama%20de%20clases%20Monster%20TECG.png)src/Diagrama de clases Monster TECG.png
+![](https://github.com/Datos-1-TEC/Proyecto-MonsterTECG/blob/master/src/Diagrama%20de%20clases%20Monster%20TECG.png)
